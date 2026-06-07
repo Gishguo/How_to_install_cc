@@ -1,0 +1,9 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://api.siliconflow.cn",
+    "ANTHROPIC_AUTH_TOKEN": "sk-在这里替换成你自己的硅基流动密钥",
+    "ANTHROPIC_MODEL": "moonshotai/Kimi-K2-Instruct-0905",
+    "ANTHROPIC_SMALL_FAST_MODEL": "moonshotai/Kimi-K2-Instruct-0905",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  }
+}

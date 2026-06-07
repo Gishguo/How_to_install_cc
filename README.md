@@ -23,6 +23,9 @@
 - [10. 安全提醒](#10-安全提醒)
 - [附录 A：macOS / Linux 配置](#附录-amacos--linux-配置)
 
+> 📚 想接其它平台？另有专门教程：
+> - **[SiliconFlow（硅基流动）接入教程 →](docs/siliconflow.md)**（用 Kimi K2 / GLM / DeepSeek 等国产模型）
+
 ---
 
 ## 0. 这份教程能帮你得到什么
