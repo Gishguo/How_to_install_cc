@@ -1,0 +1,8 @@
+# 不要把真实令牌 / 个人配置传上来
+settings.json
+.claude/
+*.local.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
